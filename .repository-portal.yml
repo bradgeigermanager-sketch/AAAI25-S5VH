@@ -38,7 +38,6 @@ overrides:
   eval.py: {category: evaluation-entry-point, tags: [retrieval, metrics]}
 exclude:
   - "data/**"
-  - "dataset/**"
   - "logs/**"
   - "checkpoint/**"
   - "checkpoints/**"
