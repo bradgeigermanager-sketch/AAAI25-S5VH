@@ -1,0 +1,59 @@
+version: 1
+repository: bradgeigermanager-sketch/AAAI25-S5VH
+title: S5VH — Efficient Self-Supervised Video Hashing with Selective State Spaces
+description: Research implementation for an AAAI 2025 video-hashing method using selective state-space models, with model, configuration, training, preprocessing and evaluation code.
+welcome: This portal provides a source-linked reading view. It does not execute model code, download datasets, expose binary checkpoints or claim that the published experiments have been reproduced.
+start_here:
+  - README.md
+  - train.py
+  - preprocess.py
+  - eval.py
+  - configs/config.py
+sections:
+  - id: research-overview
+    title: Research overview and setup
+    include: [README.md]
+  - id: configuration
+    title: Model and experiment configurations
+    include: ["configs/**"]
+  - id: model-architecture
+    title: Model architecture and builders
+    include: ["model/**"]
+  - id: inference
+    title: Inference components
+    include: ["inference/**"]
+  - id: optimization
+    title: Optimization and training utilities
+    include: ["optim/**"]
+  - id: training-evaluation
+    title: Training, preprocessing and evaluation entry points
+    include: [train.py, preprocess.py, eval.py]
+  - id: utility-code
+    title: Utility and preprocessing code
+    include: ["utils/**", "dataset/**"]
+overrides:
+  README.md: {category: research-overview, tags: [paper, setup, start-here]}
+  train.py: {category: training-entry-point, tags: [pytorch, training]}
+  preprocess.py: {category: preprocessing-entry-point, tags: [features, preprocessing]}
+  eval.py: {category: evaluation-entry-point, tags: [retrieval, metrics]}
+exclude:
+  - "data/**"
+  - "dataset/**"
+  - "logs/**"
+  - "checkpoint/**"
+  - "checkpoints/**"
+  - "runs/**"
+  - "outputs/**"
+  - "**/*.pt"
+  - "**/*.pth"
+  - "**/*.h5"
+  - "**/*.mat"
+  - "**/*.npy"
+  - "**/*.npz"
+  - "**/*.bin"
+  - "**/*.ckpt"
+  - "**/.env"
+  - "**/*.pem"
+  - "**/*.key"
+  - "**/*credentials*"
+  - "**/*secret*"
